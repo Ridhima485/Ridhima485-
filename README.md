@@ -1,4 +1,4 @@
-# Hii 👋 Ridhima
+# Hii 👋 I'm Ridhima
 
 ## 👩‍💻 About Me
 - 🎓  Computer Science & Engineering  
