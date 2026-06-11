@@ -1,10 +1,10 @@
-# Hii 👋 I'm abc
+# Hii 👋 idhima
 
 ## 👩‍💻 About Me
 - 🎓  Computer Science & Engineering  
-- 🌱 Currently exploring **Cybersecurity**, **Machine Learning**, and **Quantum Computing**  
+- 🌱 Currently exploring **Cybersecurity**, **IOT**, and **BLOCKCHAIN**  
 - 💻 Skilled in **C++, HTML, CSS**  
-- 📊 Passionate about Research & Development  
+   
 
 ---
 
@@ -20,7 +20,7 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
 
 
 
